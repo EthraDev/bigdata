@@ -1,0 +1,10 @@
+prefect
+minio
+pandas
+pyarrow
+faker
+streamlit
+plotly
+python-dotenv
+pytest
+scikit-learn

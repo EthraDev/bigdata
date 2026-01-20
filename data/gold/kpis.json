@@ -1,0 +1,142 @@
+{
+  "total_transactions": 14348,
+  "total_revenue": 7880024.26,
+  "revenue_by_country": [
+    {
+      "country": "Australia",
+      "montant": 1409961.9
+    },
+    {
+      "country": "Canada",
+      "montant": 1257735.99
+    },
+    {
+      "country": "France",
+      "montant": 1331605.11
+    },
+    {
+      "country": "Germany",
+      "montant": 1334261.11
+    },
+    {
+      "country": "Uk",
+      "montant": 1311798.45
+    },
+    {
+      "country": "Usa",
+      "montant": 1234661.7
+    }
+  ],
+  "volumes_month": [
+    {
+      "month": "2024-01",
+      "transactions": 250
+    },
+    {
+      "month": "2024-02",
+      "transactions": 589
+    },
+    {
+      "month": "2024-03",
+      "transactions": 587
+    },
+    {
+      "month": "2024-04",
+      "transactions": 579
+    },
+    {
+      "month": "2024-05",
+      "transactions": 659
+    },
+    {
+      "month": "2024-06",
+      "transactions": 613
+    },
+    {
+      "month": "2024-07",
+      "transactions": 588
+    },
+    {
+      "month": "2024-08",
+      "transactions": 586
+    },
+    {
+      "month": "2024-09",
+      "transactions": 568
+    },
+    {
+      "month": "2024-10",
+      "transactions": 574
+    },
+    {
+      "month": "2024-11",
+      "transactions": 654
+    },
+    {
+      "month": "2024-12",
+      "transactions": 574
+    },
+    {
+      "month": "2025-01",
+      "transactions": 584
+    },
+    {
+      "month": "2025-02",
+      "transactions": 507
+    },
+    {
+      "month": "2025-03",
+      "transactions": 627
+    },
+    {
+      "month": "2025-04",
+      "transactions": 615
+    },
+    {
+      "month": "2025-05",
+      "transactions": 611
+    },
+    {
+      "month": "2025-06",
+      "transactions": 554
+    },
+    {
+      "month": "2025-07",
+      "transactions": 615
+    },
+    {
+      "month": "2025-08",
+      "transactions": 614
+    },
+    {
+      "month": "2025-09",
+      "transactions": 628
+    },
+    {
+      "month": "2025-10",
+      "transactions": 603
+    },
+    {
+      "month": "2025-11",
+      "transactions": 574
+    },
+    {
+      "month": "2025-12",
+      "transactions": 632
+    },
+    {
+      "month": "2026-01",
+      "transactions": 363
+    }
+  ],
+  "montant_distribution": {
+    "count": 14348.0,
+    "mean": 549.2071550041818,
+    "std": 528.2262294297828,
+    "min": 5.01,
+    "25%": 154.3975,
+    "50%": 379.07500000000005,
+    "75%": 746.655,
+    "max": 2499.1
+  }
+}

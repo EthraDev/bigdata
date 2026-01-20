@@ -1,0 +1,55 @@
+{
+  "initial": {
+    "clients": {
+      "rows": 1500,
+      "columns": [
+        "client_id",
+        "name",
+        "email",
+        "date_inscription",
+        "country"
+      ]
+    },
+    "achats": {
+      "rows": 14348,
+      "columns": [
+        "id_achat",
+        "id_client",
+        "date_achat",
+        "montant",
+        "produit"
+      ]
+    }
+  },
+  "clients": {
+    "path": "data\\silver\\clients_silver.csv",
+    "qc": {
+      "n_rows": 1500,
+      "nulls_per_column": {
+        "client_id": 0,
+        "name": 0,
+        "email": 0,
+        "date_inscription": 0,
+        "country": 0
+      },
+      "n_duplicates": 0
+    }
+  },
+  "achats": {
+    "path": "data\\silver\\achats_silver.csv",
+    "qc": {
+      "n_rows": 14348,
+      "nulls_per_column": {
+        "id_achat": 0,
+        "id_client": 0,
+        "date_achat": 0,
+        "montant": 0,
+        "produit": 0,
+        "anomaly_score": 0,
+        "is_anomaly": 0,
+        "quality_score": 0
+      },
+      "n_duplicates": 0
+    }
+  }
+}
